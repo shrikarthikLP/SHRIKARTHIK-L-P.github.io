@@ -162,21 +162,6 @@
       box-shadow: 0 12px 30px rgba(37, 99, 235, 0.25);
     }
 
-    .photo-btn {
-      font-size: 0.72rem;
-      color: var(--accent-soft);
-      background: rgba(30, 58, 99, 0.45);
-      border: 1px solid var(--border);
-      padding: 0.3rem 0.7rem;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: background 0.2s;
-    }
-
-    .photo-btn:hover {
-      background: rgba(37, 99, 235, 0.35);
-    }
-
     .hero-name {
       font-size: clamp(2rem, 4vw, 2.8rem);
       font-weight: 800;
@@ -642,11 +627,7 @@
     <section id="about">
       <div class="hero-card">
         <div class="photo-wrap">
-          <img id="profileImg" class="profile-photo" src="profile_photo.jpg" alt="Shri Karthik L P" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22185%22 height=%22225%22 viewBox=%220 0 185 225%22><rect width=%22185%22 height=%22225%22 fill=%22%230f223d%22/><text x=%2292%22 y=%22118%22 font-family=%22Arial%22 font-size=%2242%22 font-weight=%22bold%22 fill=%22%2360a5fa%22 text-anchor=%22middle%22>SK</text></svg>'" />
-          <label class="photo-btn">
-            Change Photo
-            <input type="file" accept="image/*" style="display:none" onchange="previewPhoto(event)" />
-          </label>
+          <img id="profileImg" class="profile-photo" src="Profile photo.jpeg" alt="Shri Karthik L P" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22185%22 height=%22225%22 viewBox=%220 0 185 225%22><rect width=%22185%22 height=%22225%22 fill=%22%230f223d%22/><text x=%2292%22 y=%22118%22 font-family=%22Arial%22 font-size=%2242%22 font-weight=%22bold%22 fill=%22%2360a5fa%22 text-anchor=%22middle%22>SK</text></svg>'" />
         </div>
 
         <div>
@@ -1003,17 +984,6 @@
   </div>
 
   <script>
-    // Local profile photo preview
-    function previewPhoto(event) {
-      const file = event.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = e => {
-        document.getElementById('profileImg').src = e.target.result;
-      };
-      reader.readAsDataURL(file);
-    }
-
     // Certificate modal data
     const certs = {
       titsc: {
